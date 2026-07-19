@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# Dataset (gated PathoCell/PhenoCell data -- download locally, never commit)
+PathoCell/
+
+# Processed data + cached feature arrays (regenerable from the data notebook)
+data/processed/
+*.npy
+*.npz
+
+# Trained model artifacts + generated figures
+models/*.joblib
+*.png
+
+# Notebook + Python cruft
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
