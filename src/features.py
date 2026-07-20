@@ -36,6 +36,27 @@ FEATURE_NAMES = (
     + ["nuc_frac", "nuc_count"]
 )
 
+# With spatial context we append the mean of each patch's 8 neighbours' features,
+# so a patch is described by its own 33 features + its neighbourhood's 33 = 66.
+FEATURE_NAMES_CONTEXT = FEATURE_NAMES + [f"{n}_nbr" for n in FEATURE_NAMES]
+
+
+def _neighbor_mean(grid):
+    """Mean of the 8 surrounding cells for each cell of a (nR, nC, F) grid.
+    Border cells average only their available neighbours."""
+    nR, nC, _ = grid.shape
+    s = np.zeros_like(grid)
+    c = np.zeros((nR, nC, 1), dtype=np.float32)
+    for dr in (-1, 0, 1):
+        for dc in (-1, 0, 1):
+            if dr == 0 and dc == 0:
+                continue
+            sr, dr_dst = slice(max(0, dr), nR + min(0, dr)), slice(max(0, -dr), nR + min(0, -dr))
+            sc, dc_dst = slice(max(0, dc), nC + min(0, dc)), slice(max(0, -dc), nC + min(0, -dc))
+            s[dr_dst, dc_dst] += grid[sr, sc]
+            c[dr_dst, dc_dst] += 1
+    return s / np.clip(c, 1, None)
+
 
 def patch_features_for_tile(image_chw, semantic_mask, patch=PATCH, stain_normalize=True):
     """(feats, labels) for every patch. 33 features: color/stain, LBP, HOG, nuclei."""
@@ -85,15 +106,22 @@ def patch_features_for_tile(image_chw, semantic_mask, patch=PATCH, stain_normali
 
 
 def build_split(dataset, patch=PATCH, drop_padding=True, min_content=0.5,
-                stain_normalize=True):
+                stain_normalize=True, context=False):
     """Stack patch features/labels over a split.
 
     drop_padding excludes padded patches; stain_normalize applies Macenko first.
+    context=True appends each patch's 8-neighbour mean features (33 -> 66),
+    computed on the full grid *before* padding patches are dropped.
     """
+    side = (224 - patch) // patch + 1
     Xs, ys = [], []
     for item in tqdm(dataset, desc="patches"):
         f, l = patch_features_for_tile(item["image"], item["semantic_mask"],
                                        patch, stain_normalize=stain_normalize)
+        if context:
+            grid = f.reshape(side, side, -1)
+            nbr = _neighbor_mean(grid)
+            f = np.concatenate([grid, nbr], axis=2).reshape(side * side, -1)
         if drop_padding:
             keep = valid_patch_mask(item["image"], patch, min_content=min_content)
             f, l = f[keep], l[keep]
