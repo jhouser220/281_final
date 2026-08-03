@@ -1,0 +1,7 @@
+{
+  "encoder": "resnet18",
+  "device": "cpu",
+  "train_seconds": 504.10201889999735,
+  "valid_seconds": 133.87799649999943,
+  "test_seconds": 130.71682950000104
+}

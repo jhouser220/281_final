@@ -1,0 +1,215 @@
+{
+  "tile_counts": {
+    "train": 4662,
+    "valid": 1008,
+    "test": 1197
+  },
+  "n_classes_including_background": 15,
+  "labels": {
+    "0": "Background",
+    "1": "B cells",
+    "2": "Macrophages/Monocytes",
+    "3": "Adipocytes",
+    "4": "Dendritic cells",
+    "5": "T cells",
+    "6": "Granulocytes",
+    "7": "NK cells",
+    "8": "Nerves",
+    "9": "Plasma cells",
+    "10": "Smooth muscle",
+    "11": "Stroma",
+    "12": "Tumor cells",
+    "13": "Vasculature/Lymphatics",
+    "14": "Other cells"
+  },
+  "split_is_grouped_by_sample_name": true,
+  "train_patches": 780072,
+  "train_class_counts": {
+    "0": {
+      "name": "Background",
+      "count": 561186
+    },
+    "1": {
+      "name": "B cells",
+      "count": 14175
+    },
+    "2": {
+      "name": "Macrophages/Monocytes",
+      "count": 35942
+    },
+    "3": {
+      "name": "Adipocytes",
+      "count": 1610
+    },
+    "4": {
+      "name": "Dendritic cells",
+      "count": 323
+    },
+    "5": {
+      "name": "T cells",
+      "count": 32375
+    },
+    "6": {
+      "name": "Granulocytes",
+      "count": 15571
+    },
+    "7": {
+      "name": "NK cells",
+      "count": 358
+    },
+    "8": {
+      "name": "Nerves",
+      "count": 534
+    },
+    "9": {
+      "name": "Plasma cells",
+      "count": 7456
+    },
+    "10": {
+      "name": "Smooth muscle",
+      "count": 25979
+    },
+    "11": {
+      "name": "Stroma",
+      "count": 16033
+    },
+    "12": {
+      "name": "Tumor cells",
+      "count": 46865
+    },
+    "13": {
+      "name": "Vasculature/Lymphatics",
+      "count": 10976
+    },
+    "14": {
+      "name": "Other cells",
+      "count": 10689
+    }
+  },
+  "valid_patches": 168660,
+  "valid_class_counts": {
+    "0": {
+      "name": "Background",
+      "count": 128806
+    },
+    "1": {
+      "name": "B cells",
+      "count": 2324
+    },
+    "2": {
+      "name": "Macrophages/Monocytes",
+      "count": 6667
+    },
+    "3": {
+      "name": "Adipocytes",
+      "count": 248
+    },
+    "4": {
+      "name": "Dendritic cells",
+      "count": 68
+    },
+    "5": {
+      "name": "T cells",
+      "count": 4946
+    },
+    "6": {
+      "name": "Granulocytes",
+      "count": 4926
+    },
+    "7": {
+      "name": "NK cells",
+      "count": 3
+    },
+    "8": {
+      "name": "Nerves",
+      "count": 75
+    },
+    "9": {
+      "name": "Plasma cells",
+      "count": 1340
+    },
+    "10": {
+      "name": "Smooth muscle",
+      "count": 3363
+    },
+    "11": {
+      "name": "Stroma",
+      "count": 4026
+    },
+    "12": {
+      "name": "Tumor cells",
+      "count": 7373
+    },
+    "13": {
+      "name": "Vasculature/Lymphatics",
+      "count": 2478
+    },
+    "14": {
+      "name": "Other cells",
+      "count": 2017
+    }
+  },
+  "test_patches": 200407,
+  "test_class_counts": {
+    "0": {
+      "name": "Background",
+      "count": 154452
+    },
+    "1": {
+      "name": "B cells",
+      "count": 2607
+    },
+    "2": {
+      "name": "Macrophages/Monocytes",
+      "count": 10490
+    },
+    "3": {
+      "name": "Adipocytes",
+      "count": 309
+    },
+    "4": {
+      "name": "Dendritic cells",
+      "count": 37
+    },
+    "5": {
+      "name": "T cells",
+      "count": 9151
+    },
+    "6": {
+      "name": "Granulocytes",
+      "count": 3022
+    },
+    "7": {
+      "name": "NK cells",
+      "count": 5
+    },
+    "8": {
+      "name": "Nerves",
+      "count": 59
+    },
+    "9": {
+      "name": "Plasma cells",
+      "count": 1394
+    },
+    "10": {
+      "name": "Smooth muscle",
+      "count": 3641
+    },
+    "11": {
+      "name": "Stroma",
+      "count": 2629
+    },
+    "12": {
+      "name": "Tumor cells",
+      "count": 8409
+    },
+    "13": {
+      "name": "Vasculature/Lymphatics",
+      "count": 2042
+    },
+    "14": {
+      "name": "Other cells",
+      "count": 2160
+    }
+  }
+}

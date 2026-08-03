@@ -41,20 +41,26 @@ FEATURE_NAMES = (
 FEATURE_NAMES_CONTEXT = FEATURE_NAMES + [f"{n}_nbr" for n in FEATURE_NAMES]
 
 
-def _neighbor_mean(grid):
-    """Mean of the 8 surrounding cells for each cell of a (nR, nC, F) grid.
-    Border cells average only their available neighbours."""
+def _neighbor_mean(grid, valid=None):
+    """Mean of the valid 8-neighbours for each cell of a ``(nR, nC, F)`` grid.
+
+    ``valid`` prevents artificial padding patches from contributing context to
+    real tissue patches. When it is omitted, every grid cell is used.
+    """
     nR, nC, _ = grid.shape
     s = np.zeros_like(grid)
     c = np.zeros((nR, nC, 1), dtype=np.float32)
+    if valid is None:
+        valid = np.ones((nR, nC), dtype=bool)
     for dr in (-1, 0, 1):
         for dc in (-1, 0, 1):
             if dr == 0 and dc == 0:
                 continue
             sr, dr_dst = slice(max(0, dr), nR + min(0, dr)), slice(max(0, -dr), nR + min(0, -dr))
             sc, dc_dst = slice(max(0, dc), nC + min(0, dc)), slice(max(0, -dc), nC + min(0, -dc))
-            s[dr_dst, dc_dst] += grid[sr, sc]
-            c[dr_dst, dc_dst] += 1
+            source_valid = valid[sr, sc][..., None]
+            s[dr_dst, dc_dst] += grid[sr, sc] * source_valid
+            c[dr_dst, dc_dst] += source_valid
     return s / np.clip(c, 1, None)
 
 
@@ -106,28 +112,49 @@ def patch_features_for_tile(image_chw, semantic_mask, patch=PATCH, stain_normali
 
 
 def build_split(dataset, patch=PATCH, drop_padding=True, min_content=0.5,
-                stain_normalize=True, context=False):
+                stain_normalize=True, context=False, return_metadata=False):
     """Stack patch features/labels over a split.
 
-    drop_padding excludes padded patches; stain_normalize applies Macenko first.
-    context=True appends each patch's 8-neighbour mean features (33 -> 66),
-    computed on the full grid *before* padding patches are dropped.
+    ``context=True`` appends valid-neighbour means (33 -> 66). When
+    ``return_metadata=True``, row-aligned tile/sample identifiers are returned
+    so deep embeddings, grouped uncertainty estimates, and audit plots can use
+    exactly the same observations.
     """
     side = (224 - patch) // patch + 1
     Xs, ys = [], []
-    for item in tqdm(dataset, desc="patches"):
+    tile_indices, patch_indices, sample_names, tile_names = [], [], [], []
+    for tile_idx, item in enumerate(tqdm(dataset, desc="patches")):
         f, l = patch_features_for_tile(item["image"], item["semantic_mask"],
                                        patch, stain_normalize=stain_normalize)
+        keep = valid_patch_mask(item["image"], patch, min_content=min_content)
         if context:
             grid = f.reshape(side, side, -1)
-            nbr = _neighbor_mean(grid)
+            nbr = _neighbor_mean(grid, keep.reshape(side, side))
             f = np.concatenate([grid, nbr], axis=2).reshape(side * side, -1)
         if drop_padding:
-            keep = valid_patch_mask(item["image"], patch, min_content=min_content)
             f, l = f[keep], l[keep]
+            kept_patch_indices = np.flatnonzero(keep)
+        else:
+            kept_patch_indices = np.arange(len(l))
         Xs.append(f)
         ys.append(l)
-    return np.vstack(Xs), np.concatenate(ys)
+        if return_metadata:
+            n = len(l)
+            tile_indices.append(np.full(n, tile_idx, dtype=np.int32))
+            patch_indices.append(kept_patch_indices.astype(np.int16))
+            sample_names.append(np.full(n, item["sample_name"], dtype=object))
+            tile_names.append(np.full(n, item["tile_name"], dtype=object))
+
+    X, y = np.vstack(Xs), np.concatenate(ys)
+    if not return_metadata:
+        return X, y
+    metadata = {
+        "tile_index": np.concatenate(tile_indices),
+        "patch_index": np.concatenate(patch_indices),
+        "sample_name": np.concatenate(sample_names),
+        "tile_name": np.concatenate(tile_names),
+    }
+    return X, y, metadata
 
 
 # --------------------- whole-tile features (routed) -------------------------
