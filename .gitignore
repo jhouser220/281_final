@@ -17,5 +17,8 @@ models/*.joblib
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
-report/
 .gitignore
+*.pt 
+pytest*
+tests/
+tmp/

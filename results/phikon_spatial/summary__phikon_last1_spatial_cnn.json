@@ -1,0 +1,15 @@
+{
+  "architecture": "phikon_last1_spatial_cnn",
+  "display_name": "Phikon-v2 last-block fine-tune + spatial cnn",
+  "unfrozen_blocks": 1,
+  "trainable_parameters": 12920143,
+  "best_epoch": 2,
+  "valid_macro_f1_biological": 0.23666307241848056,
+  "train_seconds": 253.3404329000041,
+  "test_inference_seconds": 13.645531499991193,
+  "test_ms_per_patch": 1.5756964780590292,
+  "test_accuracy": 0.32990762124711315,
+  "test_macro_f1_all": 0.26050953159460294,
+  "test_macro_f1_biological": 0.24039417369960728,
+  "test_weighted_f1": 0.31865346464051486
+}

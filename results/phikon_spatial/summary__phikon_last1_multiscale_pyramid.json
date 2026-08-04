@@ -1,0 +1,15 @@
+{
+  "architecture": "phikon_last1_multiscale_pyramid",
+  "display_name": "Phikon-v2 last-block fine-tune + multiscale pyramid",
+  "unfrozen_blocks": 1,
+  "trainable_parameters": 12938127,
+  "best_epoch": 3,
+  "valid_macro_f1_biological": 0.2369660016773647,
+  "train_seconds": 253.67619069997454,
+  "test_inference_seconds": 13.670573699986562,
+  "test_ms_per_patch": 1.5785881870654228,
+  "test_accuracy": 0.33452655889145494,
+  "test_macro_f1_all": 0.2647482695047941,
+  "test_macro_f1_biological": 0.24257628988956645,
+  "test_weighted_f1": 0.3248489795556049
+}

@@ -1,4 +1,4 @@
-﻿"""Rubric-aligned experiment and visualization helpers.
+"""Rubric-aligned experiment and visualization helpers.
 
 The functions in this module deliberately keep model selection on the validation
 split. Test predictions are produced only for the winning configuration of each
@@ -165,7 +165,9 @@ def _plot_confusion(y_true, y_pred, label_dict, path, title):
     ax.set_ylabel("True cell type")
     ax.set_title(title)
     fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04, label="Row-normalized proportion")
-    fig.tight_layout()
+    # Reserve an explicit label gutter: tight_layout can still clip the longest
+    # pathology class names once the figure is scaled into the report.
+    fig.subplots_adjust(left=0.27, right=0.90, bottom=0.09, top=0.92)
     fig.savefig(path, dpi=170)
     plt.close(fig)
 
@@ -181,7 +183,9 @@ def _plot_per_class(y_true, y_pred, label_dict, path, title):
     ax.set_xlabel("F1 score")
     ax.set_title(title)
     ax.grid(axis="x", alpha=.25)
-    fig.tight_layout()
+    # Reserve an explicit label gutter: tight_layout can still clip the longest
+    # pathology class names once the figure is scaled into the report.
+    fig.subplots_adjust(left=0.27, right=0.90, bottom=0.09, top=0.92)
     fig.savefig(path, dpi=170)
     plt.close(fig)
 

@@ -1,0 +1,7 @@
+{
+  "encoder": "owkin/phikon-v2",
+  "device": "cuda",
+  "train_seconds": 100.83792949997587,
+  "valid_seconds": 24.523570400022436,
+  "test_seconds": 28.775784400000703
+}

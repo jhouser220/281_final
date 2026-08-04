@@ -1,4 +1,4 @@
-﻿# DATASCI 281 Final Project: Cell-Type Classification in H&E Histology
+# DATASCI 281 Final Project: Cell-Type Classification in H&E Histology
 
 This repository implements a reproducible, rubric-aligned comparison of simple,
 handcrafted, and pretrained image features for PhenoCell patch classification.
@@ -51,18 +51,32 @@ python run_project.py visualize
 python run_project.py report
 ```
 
-Optional advanced pathology model:
+Executed advanced pathology models:
 
 ```powershell
-python run_project.py embed --encoder phikon_v2 --batch-size 2
+python run_project.py phikon-grids --batch-size 4
 python run_project.py experiments --include-phikon
-python run_project.py advanced --epochs 30
+python run_project.py deep-variants --epochs 30 --batch-size 32
+python run_project.py cache-phikon-pixels --batch-size 32
+python run_project.py finetune-phikon --head multiscale_pyramid --epochs 3 --batch-size 4
+python run_project.py finetune-phikon --head spatial_cnn --epochs 3 --batch-size 4
+python -m src.deep_reporting
+python run_project.py visualize --include-phikon
 python run_project.py report
 ```
 
 `Phikon-v2` is a roughly 300M-parameter ViT-L/16 model. A CUDA-enabled PyTorch
 environment is strongly recommended. Its 196 contextual patch tokens align
 exactly with the project's 14 x 14 grid.
+
+## Executed deep-model results
+
+The frozen Phikon-v2 multi-scale pyramid is the selected model: validation/test
+biological macro-F1 `0.241/0.249`, compared with `0.166` for ResNet-18
+logistic regression. The Phikon token MLP reached `0.238`, the 2D transformer
+`0.236`, and the spatial CNN `0.232`. Unfreezing the final Phikon block did
+not help (`0.243` with the multi-scale head and `0.240` with the spatial CNN).
+All values use the identical rubric subset and validation-only epoch selection.
 
 ## Experimental design
 
@@ -86,7 +100,7 @@ complete training subset before one final test evaluation.
 
 - `data/processed/patch_dataset.npz`: canonical 66-feature table and row metadata
 - `data/processed/rubric_subset.npz`: shared comparison rows
-- `results/model_summary.csv`: primary accuracy, macro-F1, and timing table
+- `results/model_summary.csv`: required linear-classifier comparison`n- `results/deep_model_summary.csv`: consolidated ResNet/Phikon architecture results`n- `results/phikon_spatial/`: histories, predictions, per-class tables, and checkpoints
 - `results/validation_search.csv`: complete validation-only search history
 - `results/per_class__*.csv`: category-level precision, recall, F1, and support
 - `figures/`: feature illustrations, variation, PCA/t-SNE, confusion matrices
@@ -107,7 +121,7 @@ complete training subset before one final test evaluation.
 ## Tests
 
 ```powershell
-python -m pytest -q
+python -m pytest -q tests -p no:cacheprovider
 ```
 
 ## Team contributions

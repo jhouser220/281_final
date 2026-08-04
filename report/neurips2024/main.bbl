@@ -1,0 +1,70 @@
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Cortes and Vapnik(1995)]{cortes1995svm}
+Corinna Cortes and Vladimir Vapnik.
+\newblock Support-vector networks.
+\newblock \emph{Machine Learning}, 20:\penalty0 273--297, 1995.
+
+\bibitem[Dalal and Triggs(2005)]{dalal2005hog}
+Navneet Dalal and Bill Triggs.
+\newblock Histograms of oriented gradients for human detection.
+\newblock In \emph{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition}, pages 886--893, 2005.
+
+\bibitem[Filiot et~al.(2024)Filiot, Jacob, Mac~Kain, and Saillard]{filiot2024phikon}
+Alexandre Filiot, Paul Jacob, Alice Mac~Kain, and Charlie Saillard.
+\newblock {Phikon-v2}, a large and public feature extractor for biomarker prediction.
+\newblock \emph{arXiv preprint arXiv:2409.09173}, 2024.
+
+\bibitem[Hatamizadeh et~al.(2022)Hatamizadeh, Tang, Nath, Yang, Myronenko, Landman, Roth, and Xu]{hatamizadeh2022unetr}
+Ali Hatamizadeh, Yucheng Tang, Vishwesh Nath, Dong Yang, Andriy Myronenko, Bennett Landman, Holger~R. Roth, and Daguang Xu.
+\newblock {UNETR}: Transformers for 3d medical image segmentation.
+\newblock In \emph{Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision}, pages 574--584, 2022.
+
+\bibitem[He et~al.(2016)He, Zhang, Ren, and Sun]{he2016resnet}
+Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
+\newblock Deep residual learning for image recognition.
+\newblock In \emph{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition}, pages 770--778, 2016.
+
+\bibitem[{Kainmueller Lab}(2025)]{kainmueller2025benchmark}
+{Kainmueller Lab}.
+\newblock Pathology foundation model benchmark.
+\newblock \url{https://github.com/Kainmueller-Lab/Pathology-Foundation-Model-Benchmark}, 2025.
+\newblock Accessed 2026-08-03.
+
+\bibitem[L{\"u}scher et~al.(2025)L{\"u}scher, Koreuber, Franzen, Reith, Winklmayr, Baumann, Sch{\"u}rch, Kainm{\"u}ller, and Rumberger]{luscher2025pathocell}
+J{\'e}r{\^o}me L{\"u}scher, Nora Koreuber, Jannik Franzen, Fabian~H. Reith, Claudia Winklmayr, Elias Baumann, Christian~M. Sch{\"u}rch, Dagmar Kainm{\"u}ller, and Josef~Lorenz Rumberger.
+\newblock {PathoCellBench}: A comprehensive benchmark for cell phenotyping.
+\newblock In \emph{Medical Image Computing and Computer Assisted Intervention -- MICCAI 2025}, pages 411--420, 2025.
+\newblock \doi{10.1007/978-3-032-04981-0_39}.
+
+\bibitem[Macenko et~al.(2009)Macenko, Niethammer, Marron, Borland, Woosley, Guan, Schmitt, and Thomas]{macenko2009normalization}
+Marc Macenko, Marc Niethammer, J.~S. Marron, David Borland, John~T. Woosley, Xiaojun Guan, Charles Schmitt, and Nancy~E. Thomas.
+\newblock A method for normalizing histology slides for quantitative analysis.
+\newblock In \emph{IEEE International Symposium on Biomedical Imaging}, pages 1107--1110, 2009.
+
+\bibitem[Ojala et~al.(2002)Ojala, Pietik{\"a}inen, and M{\"a}enp{\"a}{\"a}]{ojala2002lbp}
+Timo Ojala, Matti Pietik{\"a}inen, and Topi M{\"a}enp{\"a}{\"a}.
+\newblock Multiresolution gray-scale and rotation invariant texture classification with local binary patterns.
+\newblock \emph{IEEE Transactions on Pattern Analysis and Machine Intelligence}, 24\penalty0 (7):\penalty0 971--987, 2002.
+
+\bibitem[Ranftl et~al.(2021)Ranftl, Bochkovskiy, and Koltun]{ranftl2021dpt}
+Ren{\'e} Ranftl, Alexey Bochkovskiy, and Vladlen Koltun.
+\newblock Vision transformers for dense prediction.
+\newblock In \emph{Proceedings of the IEEE/CVF International Conference on Computer Vision}, pages 12179--12188, 2021.
+
+\bibitem[van~der Maaten and Hinton(2008)]{vandermaaten2008tsne}
+Laurens van~der Maaten and Geoffrey Hinton.
+\newblock Visualizing data using {t-SNE}.
+\newblock \emph{Journal of Machine Learning Research}, 9:\penalty0 2579--2605, 2008.
+
+\bibitem[Zimmermann et~al.(2024)Zimmermann, Vorontsov, Viret, et~al.]{zimmermann2024virchow2}
+Eric Zimmermann, Eugene Vorontsov, Janick Viret, et~al.
+\newblock {Virchow2}: Scaling self-supervised mixed magnification models in pathology.
+\newblock \emph{arXiv preprint arXiv:2408.00738}, 2024.
+
+\end{thebibliography}
