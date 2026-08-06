@@ -347,9 +347,6 @@ Within these limits, the evidence is coherent across analyses. Shape alone is in
 
 On the official cell-instance task, accuracies around $0.38$ are not anomalously low---the best published accuracy is approximately $0.44$---but macro-F1 near $0.24$ confirms that fine-grained cell-type prediction from H\&E remains far from solved. The immediate methodological priority is an exact 10,000-step reproduction, followed by a controlled encoder substitution with UNI2 or Virchow2. The data priority is different: review transferred labels, acquire additional reliably labeled rare-cell examples, quantify sample-level uncertainty, and permit abstention when visual evidence is insufficient. Progress should be judged by robust per-cell-type performance across external centers, not by aggregate accuracy alone.
 
-\section*{Author Contributions}
-Anthony Mendoza: conceptualization, methodology, software, investigation, formal analysis, validation, reproducibility, visualization, and manuscript preparation. Jeff Houser: exploratory analysis, handcrafted shape-feature development, and representative-image and feature visualization. Hubert Jaegy: formal analysis, gradient-boosting diagnostics, and visualization. The repository history and experiment artifacts provide the provenance for these roles.
-
 \section*{Data and Code Availability}
 The public PathoCell data are available from \url{https://huggingface.co/datasets/Kainmueller-Lab/PathoCell}. Code, commands, tests, recorded metrics, and generated figures are available in the \href{https://github.com/anthonycarlos13/data281_final_project}{reproducibility repository}. Randomized procedures use fixed seeds, and the archive separates cached features, validation-search results, final test summaries, and dense cell-instance outputs. Exact build and experiment commands are listed in the accompanying \texttt{README.md}.
 
