@@ -1,0 +1,18 @@
+{
+  "position": 66,
+  "tile_id": 72,
+  "n_biological": 62,
+  "class_count": 6,
+  "hog_accuracy": 0.11290322580645161,
+  "linear_accuracy": 0.3064516129032258,
+  "pyramid_accuracy": 0.3064516129032258,
+  "improvement": 0.1935483870967742,
+  "tile_name": "reg053_A.hdf_TILE_9",
+  "sample_name": "reg053_A.hdf",
+  "candidate_count": 545,
+  "selection_rule": "At least 20 biological patches and three biological classes; both Phikon models must match or exceed HOG; select the tile nearest the median positive pyramid-over-HOG improvement.",
+  "outputs": [
+    "C:\\Users\\amendoza\\Documents\\data281_final_project\\report\\neurips2024\\generated\\qualitative_prediction_comparison.png",
+    "C:\\Users\\amendoza\\Documents\\data281_final_project\\report\\neurips2024\\generated\\qualitative_prediction_comparison.pdf"
+  ]
+}

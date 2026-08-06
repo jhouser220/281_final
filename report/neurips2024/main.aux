@@ -7,14 +7,14 @@
 \citation{filiot2024phikon,zimmermann2024virchow2}
 \citation{luscher2025pathocell,kainmueller2025benchmark}
 \citation{kainmueller2025benchmark}
-\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Representative tiles and derived signals. Columns visualize the original H\&E image, Macenko normalization, semantic labels, HOG response, LBP texture, and hematoxylin density for examples spanning common and rare phenotypes. The examples demonstrate why color, nuclear texture, and context are complementary rather than interchangeable.}}{2}{figure.caption.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Representative tiles and derived signals. Columns visualize the original H\&E image, Macenko stain normalization, semantic labels, HOG response, LBP texture, and the intensity of the nuclear stain for examples spanning common and rare cell types. The examples demonstrate why color, nuclear texture, and context are complementary rather than interchangeable.}}{2}{figure.caption.3}\protected@file@percent }
 \providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
-\newlabel{fig:feature-examples}{{1}{2}{Representative tiles and derived signals. Columns visualize the original H\&E image, Macenko normalization, semantic labels, HOG response, LBP texture, and hematoxylin density for examples spanning common and rare phenotypes. The examples demonstrate why color, nuclear texture, and context are complementary rather than interchangeable}{figure.caption.3}{}}
+\newlabel{fig:feature-examples}{{1}{2}{Representative tiles and derived signals. Columns visualize the original H\&E image, Macenko stain normalization, semantic labels, HOG response, LBP texture, and the intensity of the nuclear stain for examples spanning common and rare cell types. The examples demonstrate why color, nuclear texture, and context are complementary rather than interchangeable}{figure.caption.3}{}}
 \@writefile{toc}{\contentsline {paragraph}{Relation to prior work.}{2}{section*.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Two complementary evaluation units.}{2}{section*.4}\protected@file@percent }
 \citation{macenko2009normalization}
-\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces The dataset combines severe biological imbalance with acquisition-dependent padding. Split assignment is fixed by sample before any model fitting; content masks exclude padded regions from both features and labels.}}{3}{figure.caption.6}\protected@file@percent }
-\newlabel{fig:data-variation}{{2}{3}{The dataset combines severe biological imbalance with acquisition-dependent padding. Split assignment is fixed by sample before any model fitting; content masks exclude padded regions from both features and labels}{figure.caption.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces The dataset combines severe cell-class imbalance with acquisition-dependent padding. Split assignment is fixed by sample before any model fitting; content masks exclude padded regions from both features and labels.}}{3}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:data-variation}{{2}{3}{The dataset combines severe cell-class imbalance with acquisition-dependent padding. Split assignment is fixed by sample before any model fitting; content masks exclude padded regions from both features and labels}{figure.caption.6}{}}
 \@writefile{toc}{\contentsline {paragraph}{Dataset variation and imbalance.}{3}{section*.5}\protected@file@percent }
 \citation{dalal2005hog}
 \citation{ojala2002lbp}
@@ -27,54 +27,57 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Representations}{4}{subsection.2.2}\protected@file@percent }
 \citation{vandermaaten2008tsne}
 \citation{cortes1995svm}
-\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Selected handcrafted measurements by biological class. Substantial overlap is visible even after stain normalization, while several rare classes have both limited support and wide dispersion.}}{5}{figure.caption.8}\protected@file@percent }
-\newlabel{fig:variation}{{3}{5}{Selected handcrafted measurements by biological class. Substantial overlap is visible even after stain normalization, while several rare classes have both limited support and wide dispersion}{figure.caption.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Selected handcrafted measurements by cell type. Substantial overlap is visible even after stain normalization, while several rare classes have both limited support and wide dispersion.}}{5}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:variation}{{3}{5}{Selected handcrafted measurements by cell type. Substantial overlap is visible even after stain normalization, while several rare classes have both limited support and wide dispersion}{figure.caption.8}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Variation, PCA, and t-SNE}{5}{subsection.2.3}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {3}Classification}{5}{section.3}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Linear probing and selection protocol}{5}{subsection.3.1}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces PCA (left panel within each row) and t-SNE (right panel) for HOG (top) and \textsc  {Phikon-v2}{} (bottom), two endpoints of the feature hierarchy. HOG categories largely collapse onto one another; pathology-pretrained tokens form more coherent neighborhoods, although immune phenotypes remain mixed. Complete projections for all representations are included in the accompanying repository artifacts.}}{6}{figure.caption.9}\protected@file@percent }
-\newlabel{fig:embeddings}{{4}{6}{PCA (left panel within each row) and t-SNE (right panel) for HOG (top) and \phikon {} (bottom), two endpoints of the feature hierarchy. HOG categories largely collapse onto one another; pathology-pretrained tokens form more coherent neighborhoods, although immune phenotypes remain mixed. Complete projections for all representations are included in the accompanying repository artifacts}{figure.caption.9}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces PCA (left panel within each row) and t-SNE (right panel) for HOG (top) and \textsc  {Phikon-v2}{} (bottom), two endpoints of the feature hierarchy. HOG categories largely collapse onto one another; pathology-pretrained tokens form more coherent neighborhoods, although immune-cell classes remain mixed. Complete projections for all representations are included in the accompanying repository artifacts.}}{6}{figure.caption.9}\protected@file@percent }
+\newlabel{fig:embeddings}{{4}{6}{PCA (left panel within each row) and t-SNE (right panel) for HOG (top) and \phikon {} (bottom), two endpoints of the feature hierarchy. HOG categories largely collapse onto one another; pathology-pretrained tokens form more coherent neighborhoods, although immune-cell classes remain mixed. Complete projections for all representations are included in the accompanying repository artifacts}{figure.caption.9}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Main results}{6}{subsection.3.2}\protected@file@percent }
 \@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Controlled linear-probe comparison. F1 is biological macro-F1; inference excludes feature extraction. Bold marks the strongest probe.}}{7}{table.caption.10}\protected@file@percent }
 \newlabel{tab:patch-results}{{2}{7}{Controlled linear-probe comparison. F1 is biological macro-F1; inference excludes feature extraction. Bold marks the strongest probe}{table.caption.10}{}}
 \@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Test biological macro-F1 for all feature/classifier pairs. Feature choice dominates the relatively small difference between logistic regression and the linear SVM.}}{7}{figure.caption.11}\protected@file@percent }
 \newlabel{fig:model-comparison}{{5}{7}{Test biological macro-F1 for all feature/classifier pairs. Feature choice dominates the relatively small difference between logistic regression and the linear SVM}{figure.caption.11}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Per-category behavior and error structure}{7}{subsection.3.3}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Error analysis for \textsc  {Phikon-v2}{} with logistic regression: per-class precision/recall/F1 (top) and row-normalized confusion (bottom). Common categories are recognizable, but support of only 37 dendritic and five NK test patches makes reliable estimation and learning impossible.}}{8}{figure.caption.12}\protected@file@percent }
-\newlabel{fig:patch-errors}{{6}{8}{Error analysis for \phikon {} with logistic regression: per-class precision/recall/F1 (top) and row-normalized confusion (bottom). Common categories are recognizable, but support of only 37 dendritic and five NK test patches makes reliable estimation and learning impossible}{figure.caption.12}{}}
-\citation{hatamizadeh2022unetr}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Error analysis for \textsc  {Phikon-v2}{} with logistic regression: per-class precision/recall/F1 (top) and row-normalized confusion (bottom). Common categories are recognizable, but support of only 37 dendritic and five NK test patches makes learning and evaluation highly uncertain.}}{8}{figure.caption.12}\protected@file@percent }
+\newlabel{fig:patch-errors}{{6}{8}{Error analysis for \phikon {} with logistic regression: per-class precision/recall/F1 (top) and row-normalized confusion (bottom). Common categories are recognizable, but support of only 37 dendritic and five NK test patches makes learning and evaluation highly uncertain}{figure.caption.12}{}}
 \@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Advanced patch architectures. The frozen multi-scale pyramid is strongest, while final-block fine-tuning increases cost without improving test macro-F1.}}{9}{figure.caption.13}\protected@file@percent }
 \newlabel{fig:deep-comparison}{{7}{9}{Advanced patch architectures. The frozen multi-scale pyramid is strongest, while final-block fine-tuning increases cost without improving test macro-F1}{figure.caption.13}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Spatial pathology architectures}{9}{subsection.3.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.5}Literature-aligned cell-instance evaluation}{9}{subsection.3.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Spatial modeling architectures}{9}{subsection.3.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5}What the patch models predict}{9}{subsection.3.5}\protected@file@percent }
+\citation{hatamizadeh2022unetr}
 \citation{luscher2025pathocell}
 \citation{ranftl2021dpt}
-\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Cell-instance results on the official base split. Published values are taken from the PathoCellBench result workbook; local neural results reflect the stated compute budget rather than matched convergence.}}{10}{table.caption.14}\protected@file@percent }
-\newlabel{tab:dense-results}{{3}{10}{Cell-instance results on the official base split. Published values are taken from the PathoCellBench result workbook; local neural results reflect the stated compute budget rather than matched convergence}{table.caption.14}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {4}Generalizability}{10}{section.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Internal validity and leakage control.}{10}{section*.16}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Prevalence sensitivity.}{10}{section*.17}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Uncertainty and rare classes.}{10}{section*.19}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Local and published macro-F1 (top) and local per-class F1 with test support (bottom). The instance-level reproduction is close to published SimpleSeg but below the fully trained UNetR. Both local dense models score zero on dendritic and NK cells despite weighting and class-aware sampling.}}{11}{figure.caption.15}\protected@file@percent }
-\newlabel{fig:dense}{{8}{11}{Local and published macro-F1 (top) and local per-class F1 with test support (bottom). The instance-level reproduction is close to published SimpleSeg but below the fully trained UNetR. Both local dense models score zero on dendritic and NK cells despite weighting and class-aware sampling}{figure.caption.15}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Qualitative patch predictions on one held-out H\&E tile. Top: Macenko-normalized image, patch-majority ground truth, and the classes present in this comparison. Bottom: HOG with logistic regression (weakest reported patch baseline), \textsc  {Phikon-v2}{} with logistic regression (strongest linear probe), and the frozen \textsc  {Phikon-v2}{} multi-scale pyramid (best overall patch model). Panel counts report correctly classified cell-type patches for this tile; the displayed F1 values are biological macro-F1 over the full test set. White denotes padding or an invalid patch.}}{10}{figure.8}\protected@file@percent }
+\newlabel{fig:qualitative-predictions}{{8}{10}{Qualitative patch predictions on one held-out H\&E tile. Top: Macenko-normalized image, patch-majority ground truth, and the classes present in this comparison. Bottom: HOG with logistic regression (weakest reported patch baseline), \phikon {} with logistic regression (strongest linear probe), and the frozen \phikon {} multi-scale pyramid (best overall patch model). Panel counts report correctly classified cell-type patches for this tile; the displayed F1 values are biological macro-F1 over the full test set. White denotes padding or an invalid patch}{figure.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.6}Literature-aligned cell-instance evaluation}{10}{subsection.3.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Cell-instance results on the official base split. Published values are taken from the PathoCellBench result workbook; local neural results reflect the stated compute budget rather than matched convergence.}}{11}{table.caption.14}\protected@file@percent }
+\newlabel{tab:dense-results}{{3}{11}{Cell-instance results on the official base split. Published values are taken from the PathoCellBench result workbook; local neural results reflect the stated compute budget rather than matched convergence}{table.caption.14}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Selected models on all 200,407 valid test patches.}}{11}{table.caption.18}\protected@file@percent }
+\newlabel{tab:full-test}{{4}{11}{Selected models on all 200,407 valid test patches}{table.caption.18}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Generalizability}{11}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Internal validity and leakage control.}{11}{section*.16}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Prevalence sensitivity.}{11}{section*.17}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Uncertainty and rare classes.}{11}{section*.19}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{External and clinical validity.}{11}{section*.20}\protected@file@percent }
 \citation{luscher2025pathocell}
 \citation{zimmermann2024virchow2}
-\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Selected models on all 200,407 valid test patches.}}{12}{table.caption.18}\protected@file@percent }
-\newlabel{tab:full-test}{{4}{12}{Selected models on all 200,407 valid test patches}{table.caption.18}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Local and published macro-F1 (top) and local per-class F1 with test support (bottom). The instance-level reproduction is close to published SimpleSeg but below the fully trained UNetR. Both local dense models score zero on dendritic and NK cells despite weighting and class-aware sampling.}}{12}{figure.caption.15}\protected@file@percent }
+\newlabel{fig:dense}{{9}{12}{Local and published macro-F1 (top) and local per-class F1 with test support (bottom). The instance-level reproduction is close to published SimpleSeg but below the fully trained UNetR. Both local dense models score zero on dendritic and NK cells despite weighting and class-aware sampling}{figure.caption.15}{}}
 \@writefile{toc}{\contentsline {paragraph}{Explaining the literature gap.}{12}{section*.21}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5}Efficiency vs Accuracy}{12}{section.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Decision regimes.}{12}{section*.22}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Dense prediction.}{12}{section*.24}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Classifier-level accuracy--efficiency tradeoff for all six feature vectors and both linear probes. Axes are logarithmic. Feature extraction is excluded and reported separately because ResNet-18 and \textsc  {Phikon-v2}{} were encoded on different hardware.}}{13}{figure.caption.23}\protected@file@percent }
-\newlabel{fig:pareto}{{9}{13}{Classifier-level accuracy--efficiency tradeoff for all six feature vectors and both linear probes. Axes are logarithmic. Feature extraction is excluded and reported separately because ResNet-18 and \phikon {} were encoded on different hardware}{figure.caption.23}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {6}Limitations and Conclusion}{13}{section.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Classifier-level accuracy--efficiency tradeoff for all six feature vectors and both linear probes. Axes are logarithmic. Feature extraction is excluded and reported separately because ResNet-18 and \textsc  {Phikon-v2}{} were encoded on different hardware.}}{13}{figure.caption.23}\protected@file@percent }
+\newlabel{fig:pareto}{{10}{13}{Classifier-level accuracy--efficiency tradeoff for all six feature vectors and both linear probes. Axes are logarithmic. Feature extraction is excluded and reported separately because ResNet-18 and \phikon {} were encoded on different hardware}{figure.caption.23}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Efficiency vs Accuracy}{13}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Decision regimes.}{13}{section*.22}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Dense prediction.}{13}{section*.24}\protected@file@percent }
 \bibstyle{plainnat}
 \bibdata{references}
 \bibcite{cortes1995svm}{{1}{1995}{{Cortes and Vapnik}}{{}}}
 \bibcite{dalal2005hog}{{2}{2005}{{Dalal and Triggs}}{{}}}
 \bibcite{filiot2024phikon}{{3}{2024}{{Filiot et~al.}}{{Filiot, Jacob, Mac~Kain, and Saillard}}}
 \bibcite{hatamizadeh2022unetr}{{4}{2022}{{Hatamizadeh et~al.}}{{Hatamizadeh, Tang, Nath, Yang, Myronenko, Landman, Roth, and Xu}}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Limitations and Conclusion}{14}{section.6}\protected@file@percent }
 \bibcite{he2016resnet}{{5}{2016}{{He et~al.}}{{He, Zhang, Ren, and Sun}}}
 \bibcite{kainmueller2025benchmark}{{6}{2025}{{Kainmueller Lab}}{{}}}
 \bibcite{luscher2025pathocell}{{7}{2025}{{L{\"u}scher et~al.}}{{L{\"u}scher, Koreuber, Franzen, Reith, Winklmayr, Baumann, Sch{\"u}rch, Kainm{\"u}ller, and Rumberger}}}
@@ -83,4 +86,4 @@
 \bibcite{ranftl2021dpt}{{10}{2021}{{Ranftl et~al.}}{{Ranftl, Bochkovskiy, and Koltun}}}
 \bibcite{vandermaaten2008tsne}{{11}{2008}{{van~der Maaten and Hinton}}{{}}}
 \bibcite{zimmermann2024virchow2}{{12}{2024}{{Zimmermann et~al.}}{{Zimmermann, Vorontsov, Viret, et~al.}}}
-\gdef \@abspage@last{14}
+\gdef \@abspage@last{15}

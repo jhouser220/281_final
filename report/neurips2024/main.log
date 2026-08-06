@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.10)  3 AUG 2026 23:18
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.10)  5 AUG 2026 20:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -368,24 +368,24 @@ File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
 ) (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 42.
-LaTeX Font Info:    ... okay on input line 42.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 45.
+LaTeX Font Info:    ... okay on input line 45.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -462,26 +462,26 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-LaTeX Info: Redefining \microtypecontext on input line 42.
-Package microtype Info: Applying patch `item' on input line 42.
-Package microtype Info: Applying patch `toc' on input line 42.
-Package microtype Info: Applying patch `eqnum' on input line 42.
-Package microtype Info: Applying patch `footnote' on input line 42.
-Package microtype Info: Applying patch `verbatim' on input line 42.
+LaTeX Info: Redefining \microtypecontext on input line 45.
+Package microtype Info: Applying patch `item' on input line 45.
+Package microtype Info: Applying patch `toc' on input line 45.
+Package microtype Info: Applying patch `eqnum' on input line 45.
+Package microtype Info: Applying patch `footnote' on input line 45.
+Package microtype Info: Applying patch `verbatim' on input line 45.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: Automatic font expansion enabled (level 2),
 (microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
 Package microtype Info: Using default expansion set `alltext-nott'.
-LaTeX Info: Redefining \showhyphens on input line 42.
+LaTeX Info: Redefining \showhyphens on input line 45.
 Package microtype Info: No adjustment of tracking.
 Package microtype Info: No adjustment of interword spacing.
 Package microtype Info: No adjustment of character kerning.
  (c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/microtype/mt-ptm.cfg
 File: mt-ptm.cfg 2006/04/20 v1.7 microtype config. file: Times (RS)
 )
-Package hyperref Info: Link coloring ON on input line 42.
+Package hyperref Info: Link coloring ON on input line 45.
  (./main.out) (./main.out)
 \@outlinefile=\write3
 \openout3 = `main.out'.
@@ -494,27 +494,27 @@ File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (
 
 
 {c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 60.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 63.
  (c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 )
-<../../figures/feature_examples.png, id=79, 1425.7265pt x 711.8595pt>
+<../../figures/feature_examples.png, id=82, 1425.7265pt x 711.8595pt>
 File: ../../figures/feature_examples.png Graphic file (type png)
 <use ../../figures/feature_examples.png>
-Package pdftex.def Info: ../../figures/feature_examples.png  used on input line 69.
+Package pdftex.def Info: ../../figures/feature_examples.png  used on input line 72.
 (pdftex.def)             Requested size: 397.48499pt x 198.4612pt.
 
 
 [2 <../../figures/feature_examples.png>]
-<../../figures/class_distribution_by_split.png, id=93, 1011.78pt x 505.89pt>
+<../../figures/class_distribution_by_split.png, id=97, 1011.78pt x 505.89pt>
 File: ../../figures/class_distribution_by_split.png Graphic file (type png)
 <use ../../figures/class_distribution_by_split.png>
-Package pdftex.def Info: ../../figures/class_distribution_by_split.png  used on input line 82.
+Package pdftex.def Info: ../../figures/class_distribution_by_split.png  used on input line 85.
 (pdftex.def)             Requested size: 397.48499pt x 198.74751pt.
-<../../figures/padding_variation.png, id=94, 650.43pt x 361.35pt>
+<../../figures/padding_variation.png, id=98, 650.43pt x 361.35pt>
 File: ../../figures/padding_variation.png Graphic file (type png)
 <use ../../figures/padding_variation.png>
-Package pdftex.def Info: ../../figures/padding_variation.png  used on input line 84.
+Package pdftex.def Info: ../../figures/padding_variation.png  used on input line 87.
 (pdftex.def)             Requested size: 357.73405pt x 198.74312pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -527,49 +527,46 @@ Underfull \vbox (badness 4518) has occurred while \output is active []
 
 
 [4]
-<../../figures/feature_variation_by_class.png, id=125, 1300.86pt x 722.7pt>
+<../../figures/feature_variation_by_class.png, id=129, 1300.86pt x 722.7pt>
 File: ../../figures/feature_variation_by_class.png Graphic file (type png)
 <use ../../figures/feature_variation_by_class.png>
-Package pdftex.def Info: ../../figures/feature_variation_by_class.png  used on input line 137.
+Package pdftex.def Info: ../../figures/feature_variation_by_class.png  used on input line 140.
 (pdftex.def)             Requested size: 397.48499pt x 220.82567pt.
-<../../figures/feature_spaces/pca_tsne__hog.png, id=126, 1149.4945pt x 498.2615pt>
+<../../figures/feature_spaces/pca_tsne__hog.png, id=130, 1149.4945pt x 498.2615pt>
 File: ../../figures/feature_spaces/pca_tsne__hog.png Graphic file (type png)
 <use ../../figures/feature_spaces/pca_tsne__hog.png>
-Package pdftex.def Info: ../../figures/feature_spaces/pca_tsne__hog.png  used on input line 144.
+Package pdftex.def Info: ../../figures/feature_spaces/pca_tsne__hog.png  used on input line 147.
 (pdftex.def)             Requested size: 397.48499pt x 172.29575pt.
-<../../figures/feature_spaces/pca_tsne__phikon_v2.png, id=127, 1149.4945pt x 498.2615pt>
+<../../figures/feature_spaces/pca_tsne__phikon_v2.png, id=131, 1149.4945pt x 498.2615pt>
 File: ../../figures/feature_spaces/pca_tsne__phikon_v2.png Graphic file (type png)
 <use ../../figures/feature_spaces/pca_tsne__phikon_v2.png>
-Package pdftex.def Info: ../../figures/feature_spaces/pca_tsne__phikon_v2.png  used on input line 146.
+Package pdftex.def Info: ../../figures/feature_spaces/pca_tsne__phikon_v2.png  used on input line 149.
 (pdftex.def)             Requested size: 397.48499pt x 172.29575pt.
-
-Underfull \vbox (badness 2302) has occurred while \output is active []
-
 
 
 [5 <../../figures/feature_variation_by_class.png>]
-Underfull \vbox (badness 1460) has occurred while \output is active []
+Underfull \vbox (badness 5119) has occurred while \output is active []
 
 
 
 [6 <../../figures/feature_spaces/pca_tsne__hog.png> <../../figures/feature_spaces/pca_tsne__phikon_v2.png>]
-<../../figures/model_comparison.png, id=147, 794.97pt x 433.62pt>
+<../../figures/model_comparison.png, id=151, 794.97pt x 433.62pt>
 File: ../../figures/model_comparison.png Graphic file (type png)
 <use ../../figures/model_comparison.png>
-Package pdftex.def Info: ../../figures/model_comparison.png  used on input line 199.
+Package pdftex.def Info: ../../figures/model_comparison.png  used on input line 202.
 (pdftex.def)             Requested size: 397.48499pt x 216.81609pt.
 
 
 [7 <../../figures/model_comparison.png>]
-<../../figures/classification/per_class_f1__phikon_v2__logistic_regression.png, id=157, 722.7pt x 505.89pt>
+<../../figures/classification/per_class_f1__phikon_v2__logistic_regression.png, id=161, 722.7pt x 505.89pt>
 File: ../../figures/classification/per_class_f1__phikon_v2__logistic_regression.png Graphic file (type png)
 <use ../../figures/classification/per_class_f1__phikon_v2__logistic_regression.png>
-Package pdftex.def Info: ../../figures/classification/per_class_f1__phikon_v2__logistic_regression.png  used on input line 212.
+Package pdftex.def Info: ../../figures/classification/per_class_f1__phikon_v2__logistic_regression.png  used on input line 215.
 (pdftex.def)             Requested size: 341.83733pt x 239.28902pt.
-<../../figures/classification/confusion__phikon_v2__logistic_regression.png, id=158, 867.24pt x 722.7pt>
+<../../figures/classification/confusion__phikon_v2__logistic_regression.png, id=162, 867.24pt x 722.7pt>
 File: ../../figures/classification/confusion__phikon_v2__logistic_regression.png Graphic file (type png)
 <use ../../figures/classification/confusion__phikon_v2__logistic_regression.png>
-Package pdftex.def Info: ../../figures/classification/confusion__phikon_v2__logistic_regression.png  used on input line 214.
+Package pdftex.def Info: ../../figures/classification/confusion__phikon_v2__logistic_regression.png  used on input line 217.
 (pdftex.def)             Requested size: 302.0864pt x 251.73576pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -577,72 +574,85 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 [8 <../../figures/classification/per_class_f1__phikon_v2__logistic_regression.png> <../../figures/classification/confusion__phikon_v2__logistic_regression.png>]
-<../../figures/deep_models/deep_model_comparison.png, id=165, 794.167pt x 496.6555pt>
+<../../figures/deep_models/deep_model_comparison.png, id=169, 794.167pt x 496.6555pt>
 File: ../../figures/deep_models/deep_model_comparison.png Graphic file (type png)
 <use ../../figures/deep_models/deep_model_comparison.png>
-Package pdftex.def Info: ../../figures/deep_models/deep_model_comparison.png  used on input line 227.
+Package pdftex.def Info: ../../figures/deep_models/deep_model_comparison.png  used on input line 230.
 (pdftex.def)             Requested size: 397.48499pt x 248.57722pt.
+<generated/qualitative_prediction_comparison.pdf, id=171, 959.15076pt x 601.045pt>
+File: generated/qualitative_prediction_comparison.pdf Graphic file (type pdf)
+<use generated/qualitative_prediction_comparison.pdf>
+Package pdftex.def Info: generated/qualitative_prediction_comparison.pdf  used on input line 242.
+(pdftex.def)             Requested size: 397.48499pt x 249.0805pt.
+
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 243.
+See the caption package documentation for explanation.
+
+
+Underfull \vbox (badness 1661) has occurred while \output is active []
+
 
 
 [9 <../../figures/deep_models/deep_model_comparison.png>]
-<../../figures/dense_phenotyping/local_vs_published_macro_f1.png, id=177, 587.19376pt x 276.43275pt>
+
+[10 <./generated/qualitative_prediction_comparison.pdf>]
+<../../figures/dense_phenotyping/local_vs_published_macro_f1.png, id=297, 587.19376pt x 276.43275pt>
 File: ../../figures/dense_phenotyping/local_vs_published_macro_f1.png Graphic file (type png)
 <use ../../figures/dense_phenotyping/local_vs_published_macro_f1.png>
-Package pdftex.def Info: ../../figures/dense_phenotyping/local_vs_published_macro_f1.png  used on input line 268.
+Package pdftex.def Info: ../../figures/dense_phenotyping/local_vs_published_macro_f1.png  used on input line 283.
 (pdftex.def)             Requested size: 397.48499pt x 187.12395pt.
-<../../figures/dense_phenotyping/dense_per_class_f1.png, id=178, 587.19376pt x 423.23119pt>
+<../../figures/dense_phenotyping/dense_per_class_f1.png, id=298, 587.19376pt x 423.23119pt>
 File: ../../figures/dense_phenotyping/dense_per_class_f1.png Graphic file (type png)
 <use ../../figures/dense_phenotyping/dense_per_class_f1.png>
-Package pdftex.def Info: ../../figures/dense_phenotyping/dense_per_class_f1.png  used on input line 270.
+Package pdftex.def Info: ../../figures/dense_phenotyping/dense_per_class_f1.png  used on input line 285.
 (pdftex.def)             Requested size: 365.68546pt x 263.57597pt.
 
 
-[10]
+[11]
 
-[11 <../../figures/dense_phenotyping/local_vs_published_macro_f1.png> <../../figures/dense_phenotyping/dense_per_class_f1.png>]
-<generated/accuracy_efficiency_pareto.pdf, id=203, 673.05536pt x 264.23694pt>
+[12 <../../figures/dense_phenotyping/local_vs_published_macro_f1.png> <../../figures/dense_phenotyping/dense_per_class_f1.png>]
+<generated/accuracy_efficiency_pareto.pdf, id=323, 673.05536pt x 264.23694pt>
 File: generated/accuracy_efficiency_pareto.pdf Graphic file (type pdf)
 <use generated/accuracy_efficiency_pareto.pdf>
-Package pdftex.def Info: generated/accuracy_efficiency_pareto.pdf  used on input line 319.
+Package pdftex.def Info: generated/accuracy_efficiency_pareto.pdf  used on input line 334.
 (pdftex.def)             Requested size: 397.48499pt x 156.05165pt.
 
-Underfull \vbox (badness 7379) has occurred while \output is active []
+Underfull \vbox (badness 1565) has occurred while \output is active []
 
 
 
-[12]
+[13 <./generated/accuracy_efficiency_pareto.pdf>]
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
+ (./main.bbl
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+[14])
 
-
-
-[13 <./generated/accuracy_efficiency_pareto.pdf>] (./main.bbl)
-
-[14] (./main.aux)
+[15] (./main.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 1
 L3 programming layer <2024-11-02>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: A3A11B06C86783497C34841B80006E6E;2531.
+(rerunfilecheck)             Checksum: 2A67DAC0874396854AD14B9386446040;2741.
  ) 
 Here is how much of TeX's memory you used:
- 15016 strings out of 475228
- 246831 string characters out of 5764786
- 680207 words of memory out of 5000000
- 37358 multiletter control sequences out of 15000+600000
- 617713 words of font info for 270 fonts, out of 8000000 for 9000
+ 15036 strings out of 475228
+ 247487 string characters out of 5764786
+ 679834 words of memory out of 5000000
+ 37372 multiletter control sequences out of 15000+600000
+ 618128 words of font info for 272 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
- 75i,10n,79p,1713b,471s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <c:/Users/amendoza/Documents/data281_final_project/report/neurips2024/.texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1000.600pk><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/urw/times/utmr8a.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (14 pages, 9880618 bytes).
+ 75i,10n,79p,1791b,640s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1000.600pk><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/urw/times/utmr8a.pfb><c:/Users/amendoza/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on main.pdf (15 pages, 10046465 bytes).
 PDF statistics:
- 373 PDF objects out of 1000 (max. 8388607)
- 242 compressed objects within 3 object streams
- 68 named destinations out of 1000 (max. 500000)
- 57010 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 492 PDF objects out of 1000 (max. 8388607)
+ 269 compressed objects within 3 object streams
+ 71 named destinations out of 1000 (max. 500000)
+ 57023 words of extra memory for PDF output out of 61914 (max. 10000000)
 
