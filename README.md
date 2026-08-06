@@ -124,9 +124,3 @@ complete training subset before one final test evaluation.
 python -m pytest -q tests -p no:cacheprovider
 ```
 
-## Team contributions
-
-Repository history currently attributes the core preprocessing, model pipeline,
-and deep comparisons to Anthony Mendoza; the exploratory/HOG notebooks to
-`jhouser220`; and ROC analysis to Hubert Jaegy. The team should verify and expand
-this section in the final report before submission.
